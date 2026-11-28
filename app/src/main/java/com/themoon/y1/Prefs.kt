@@ -112,6 +112,12 @@ object Prefs {
     val REPEAT_MODE = add(IntPref("repeat_mode", 0, PrefGroup.PLAYBACK, resettable = true))
     /** Previous goes back to the start of a song that played a few seconds ([com.themoon.y1.managers.PreviousButton]). */
     val PREVIOUS_RESTARTS = add(BoolPref("previous_restarts_song", true, PrefGroup.PLAYBACK, resettable = true))
+    /** What the sleep timer does at its end ([com.themoon.y1.managers.SleepTimer]): [SLEEP_END_PAUSE] or [SLEEP_END_POWER_OFF]. */
+    val SLEEP_TIMER_END = add(IntPref("sleep_timer_end", 0, PrefGroup.PLAYBACK, resettable = true))
+    const val SLEEP_END_PAUSE = 0
+    const val SLEEP_END_POWER_OFF = 1
+    /** The last time set on the custom Sleep Timer screen, in minutes (0 = none); the list shows it on top. */
+    val SLEEP_TIMER_CUSTOM = add(IntPref("sleep_timer_custom_minutes", 0, PrefGroup.PLAYBACK, resettable = true))
     /** "preset_N" (N = index in the preset list) or "custom_<name>". */
     val EQ_PROFILE = add(StringPref("eq_profile_id", "preset_0", PrefGroup.PLAYBACK, resettable = true))
     val SOFTWARE_EQ = add(BoolPref("software_eq_enabled", false, PrefGroup.PLAYBACK))
@@ -164,15 +170,15 @@ object Prefs {
     // --- Status Bar ---
     val TIME_IN_TITLE = add(BoolPref(ClockSettings.KEY_TIME_IN_TITLE, ClockSettings.DEFAULT_TIME_IN_TITLE, PrefGroup.STATUS_BAR, resettable = true))
     val SHOW_BATTERY = add(BoolPref(StatusBarSettings.KEY_SHOW_BATTERY, StatusBarSettings.DEFAULT_SHOW_BATTERY, PrefGroup.STATUS_BAR, resettable = true))
-    val BATTERY_PERCENTAGE = add(BoolPref("show_battery_percentage", false, PrefGroup.STATUS_BAR, resettable = true))
+    val BATTERY_PERCENTAGE = add(BoolPref("show_battery_percentage", true, PrefGroup.STATUS_BAR, resettable = true))
 
     // --- Appearance ---
     /** The theme that the user selected; null before the first selection (then Classic Light). */
     val THEME_NAME = add(PrefKey("app_theme_name", PrefGroup.APPEARANCE))
-    /** Reset does not remove it: [AutoThemeManager.reset] turns Auto off and selects the default theme. */
-    val AUTO_THEME = add(BoolPref(AutoThemeManager.PREF_KEY, false, PrefGroup.APPEARANCE))
-    val TOGGLE_STYLE = add(StringPref(ToggleStyle.PREF_KEY, ToggleStyle.TEXT, PrefGroup.APPEARANCE, resettable = true))
-    val LIST_EDGES_FADE = add(BoolPref(ListEdges.PREF_KEY, false, PrefGroup.APPEARANCE, resettable = true))
+    /** Reset does not remove it: [AutoThemeManager.reset] turns Auto on and selects the theme for the time now. */
+    val AUTO_THEME = add(BoolPref(AutoThemeManager.PREF_KEY, AutoThemeManager.DEFAULT_ENABLED, PrefGroup.APPEARANCE))
+    val TOGGLE_STYLE = add(StringPref(ToggleStyle.PREF_KEY, ToggleStyle.DEFAULT, PrefGroup.APPEARANCE, resettable = true))
+    val LIST_EDGES_FADE = add(BoolPref(ListEdges.PREF_KEY, ListEdges.DEFAULT_FADE, PrefGroup.APPEARANCE, resettable = true))
     val MENU_COVER_MOTION = add(BoolPref(CoverPane.PREF, CoverPane.DEFAULT_ON, PrefGroup.APPEARANCE, resettable = true))
     val VIDEO_FILL = add(BoolPref("video_stretch_fill", false, PrefGroup.APPEARANCE, resettable = true))
 
