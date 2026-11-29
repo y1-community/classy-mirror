@@ -58,7 +58,7 @@ If you type a tag, it must not have the date and number of an existing tag (for 
 1. Merge the changes to `main`.
 2. Open Actions > Build & Release > Run workflow.
 3. Leave "Use workflow from" on `main` and `channel` on `beta`. Leave the tag empty to get the date-based tag.
-4. The workflow publishes a pre-release with the APK, `update.json`, the ROM zips and `SHA256SUMS.txt`.
+4. The workflow publishes a pre-release with the Y2 and Y1 APKs (`Classy-<tag>.apk`, `Classy-<tag>-y1.apk`), `update.json`, `update-y1.json`, the ROM zips and `SHA256SUMS.txt`.
 5. Write the release notes (see [Release notes](#release-notes)).
 
 The same from a terminal, with the [GitHub CLI](https://cli.github.com/):
@@ -114,5 +114,6 @@ Never delete a release that players may be on. Players need a newer release to m
 The workflow publishes a release with a template body. Replace it with the real notes. Follow the [release-notes skill](.agents/skills/release-notes/SKILL.md):
 
 - A beta's notes start with a line saying it is a beta.
+- The promo picture of the release comes after that line (first in a stable release). The skill has the template and the render script.
 - A beta compares against the previous release of either kind.
 - A stable release compares against the previous stable release, so its notes cover the betas in between.
