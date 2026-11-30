@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-29T19:29:21Z",
+  "generated_at": "2026-11-30T01:30:49Z",
   "source_repo": "ClassyPlayer/Classy",
   "source_fallback_repo": "",
   "mirror_repo": "y1-community/classy-mirror",
@@ -67,6 +67,227 @@
     }
   ],
   "releases": [
+    {
+      "tag": "20261129-beta.2",
+      "title": "Portable Flashing Package: Classy 20261129 (beta 2)",
+      "source_title": "Classy 20261129 (beta 2)",
+      "source_url": "https://github.com/ClassyPlayer/Classy/releases/tag/20261129-beta.2",
+      "source_fallback_url": "",
+      "published_at": "2026-11-29T23:22:22Z",
+      "prerelease": true,
+      "source_notes": "This is a beta release. To get it on the player, choose Settings > About > Update Channel > Beta.\n\n![A finer wheel on the Y2](https://github.com/user-attachments/assets/7515687d-f729-4400-b335-e09089da8169)\n\n- Wheel Mode on the Y2 now reads the centre of the pad signals: 600 positions a turn in place of 30, with no jumps at the pad edges. Smooth and Quick are in Settings > Click Wheel > Wheel Mode.\n- No flash is needed for this. At each start, the app installs or updates the wheel kernel modules and their boot script in `/system` (with root), on the Y2 and the Y1, and runs the script once.\n- Menus and games read the wheel from one position source. In games, a second finger or a quick touch far from the thumb no longer moves the position.\n- Wheel Test (Settings > Developer, after 7 pushes on About > Software Version) shows the full ring, the button marks, the angle from the wheel chip and a legend.\n- The Sleep Timer is also in Settings > Playback, so the Y1, which has no Power button, can use it.\n- The app names the player it runs on: Play On shows \"This Y1\" on a Y1, the Bluetooth name is \"Innioasis Y1\", Jellyfin gets the right device name, and the Web Server pages say \"Classy File Manager\" and \"Classy Last.fm Settings\".\n\nWheel Test on a Y2: the blue pads are under the thumb, the black ring is the pad centre and the orange mark is the angle from the wheel chip.\n\nhttps://github.com/user-attachments/assets/613127be-d76b-4169-8352-536bfdb73f35\n\n#### Release assets\n\n| File | Target device | Notes |\n| :--- | :--- | :--- |\n| `Classy-20261129-beta.2.apk` | Innioasis Y2 (Android 4.4) | Standalone launcher APK (sideload or install) |\n| `Classy-20261129-beta.2-y1.apk` | Innioasis Y1 (Android 4.2) | Standalone launcher APK (sideload or install) |\n| `update.json` | Innioasis Y2 | OTA update metadata for the in-app updater |\n| `update-y1.json` | Innioasis Y1 | OTA update metadata for the in-app updater |\n| `rom_y2.zip` | Innioasis Y2 (MT6582) | Complete flashable ROM with dual-storage, watchdog & clickwheel keylayout |\n| `rom_y1_type_a.zip` | Innioasis Y1 (Type A) | Flashable ROM for Y1 players with original firmware 2.0.0 or higher |\n| `rom_y1_type_b.zip` | Innioasis Y1 (Type B) | Flashable ROM for Y1 players with original firmware below 2.0.0 |\n| `SHA256SUMS.txt` | All files | SHA-256 integrity checksums |\n\nFull changelog: https://github.com/ClassyPlayer/Classy/compare/20261129-beta...20261129-beta.2\n",
+      "assets": [
+        {
+          "name": "rom_y1_type_a-windows.zip",
+          "source_asset": "rom_y1_type_a.zip",
+          "platform": "windows",
+          "model": "Y1",
+          "type": "Type A",
+          "size": 633554561,
+          "sha256": "97285802d679914daf8f2f706218c3f40031d57b534a1deb44928f67ddc8000d",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/rom_y1_type_a-windows.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261129-beta.2/rom_y1_type_a-windows.zip"
+        },
+        {
+          "name": "rom_y1_type_a-windows-legacy.zip",
+          "source_asset": "rom_y1_type_a.zip",
+          "platform": "windows-legacy",
+          "model": "Y1",
+          "type": "Type A",
+          "size": 518647589,
+          "sha256": "bd1597486827e6fe99280387235b4f845d3a9ef398d517587d0085f748d274bb",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/rom_y1_type_a-windows-legacy.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261129-beta.2/rom_y1_type_a-windows-legacy.zip"
+        },
+        {
+          "name": "rom_y1_type_a-linux.zip",
+          "source_asset": "rom_y1_type_a.zip",
+          "platform": "linux",
+          "model": "Y1",
+          "type": "Type A",
+          "size": 745491799,
+          "sha256": "e5b913f83dca303c74cd7a584fbcf9ff998d937e8412323c434209f412790912",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/rom_y1_type_a-linux.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261129-beta.2/rom_y1_type_a-linux.zip"
+        },
+        {
+          "name": "rom_y1_type_a-linux-arm64.zip",
+          "source_asset": "rom_y1_type_a.zip",
+          "platform": "linux-arm64",
+          "model": "Y1",
+          "type": "Type A",
+          "size": 570394869,
+          "sha256": "f32f76d34029b5b47f3894923fc91470778a9a5e4c924f34d9ef8009063b249a",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/rom_y1_type_a-linux-arm64.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261129-beta.2/rom_y1_type_a-linux-arm64.zip"
+        },
+        {
+          "name": "rom_y1_type_a-linux-legacy.zip",
+          "source_asset": "rom_y1_type_a.zip",
+          "platform": "linux-legacy",
+          "model": "Y1",
+          "type": "Type A",
+          "size": 517061870,
+          "sha256": "b632f701007171e3076bda6cd98017b9cf69f890b150fe01d34e1e7d49a3f48b",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/rom_y1_type_a-linux-legacy.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261129-beta.2/rom_y1_type_a-linux-legacy.zip"
+        },
+        {
+          "name": "rom_y1_type_a-macos.zip",
+          "source_asset": "rom_y1_type_a.zip",
+          "platform": "macos",
+          "model": "Y1",
+          "type": "Type A",
+          "size": 553064429,
+          "sha256": "f06208a1bbeced277e03009a8de65c0081a11b1bc65f3dfc43c139296acca27d",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/rom_y1_type_a-macos.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261129-beta.2/rom_y1_type_a-macos.zip"
+        },
+        {
+          "name": "rom_y1_type_b-windows.zip",
+          "source_asset": "rom_y1_type_b.zip",
+          "platform": "windows",
+          "model": "Y1",
+          "type": "Type B",
+          "size": 631155592,
+          "sha256": "0765236e5c167fb2964344b76a05b911fcf90a12450cb4ae82cce3b792c9e252",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/rom_y1_type_b-windows.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261129-beta.2/rom_y1_type_b-windows.zip"
+        },
+        {
+          "name": "rom_y1_type_b-windows-legacy.zip",
+          "source_asset": "rom_y1_type_b.zip",
+          "platform": "windows-legacy",
+          "model": "Y1",
+          "type": "Type B",
+          "size": 516248620,
+          "sha256": "58e8412605fefb565636e46dd16d1cd4f7970e782801758c2bc1f2f2fd10be04",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/rom_y1_type_b-windows-legacy.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261129-beta.2/rom_y1_type_b-windows-legacy.zip"
+        },
+        {
+          "name": "rom_y1_type_b-linux.zip",
+          "source_asset": "rom_y1_type_b.zip",
+          "platform": "linux",
+          "model": "Y1",
+          "type": "Type B",
+          "size": 743092830,
+          "sha256": "be570cfb9761007cad94b50cad81fe7e053de4de5c2f626a25febab653f5ce27",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/rom_y1_type_b-linux.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261129-beta.2/rom_y1_type_b-linux.zip"
+        },
+        {
+          "name": "rom_y1_type_b-linux-arm64.zip",
+          "source_asset": "rom_y1_type_b.zip",
+          "platform": "linux-arm64",
+          "model": "Y1",
+          "type": "Type B",
+          "size": 567995900,
+          "sha256": "f20f240c0de44db3a05452b86cfdabab5b5911a59e0d3e0bf742eee4ee6c638b",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/rom_y1_type_b-linux-arm64.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261129-beta.2/rom_y1_type_b-linux-arm64.zip"
+        },
+        {
+          "name": "rom_y1_type_b-linux-legacy.zip",
+          "source_asset": "rom_y1_type_b.zip",
+          "platform": "linux-legacy",
+          "model": "Y1",
+          "type": "Type B",
+          "size": 514662901,
+          "sha256": "72835a2a00afbda02d80c21a25b15da1f4a89de38bdee685cc012dbd21594017",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/rom_y1_type_b-linux-legacy.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261129-beta.2/rom_y1_type_b-linux-legacy.zip"
+        },
+        {
+          "name": "rom_y1_type_b-macos.zip",
+          "source_asset": "rom_y1_type_b.zip",
+          "platform": "macos",
+          "model": "Y1",
+          "type": "Type B",
+          "size": 550665461,
+          "sha256": "7dc241029a10e019b0b91bb69901defead285eca52aee1b5c8076e3e8c8092da",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/rom_y1_type_b-macos.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261129-beta.2/rom_y1_type_b-macos.zip"
+        },
+        {
+          "name": "rom_y2-windows.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "windows",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 542546881,
+          "sha256": "c5b041f08c55fa6edc8f492e65132feee371b40e3982ae02df744795d303a9f8",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/rom_y2-windows.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261129-beta.2/rom_y2-windows.zip"
+        },
+        {
+          "name": "rom_y2-windows-legacy.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "windows-legacy",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 427639891,
+          "sha256": "0f48b807d2baf425cef1f8c8aed8e029ed872c45242b16d7c8bb1e3496ca139e",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/rom_y2-windows-legacy.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261129-beta.2/rom_y2-windows-legacy.zip"
+        },
+        {
+          "name": "rom_y2-linux.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "linux",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 663992399,
+          "sha256": "81d41cad7038bdc1c1169806187f1eee6982140b2ebd8ba7807aa23f80a8f658",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/rom_y2-linux.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261129-beta.2/rom_y2-linux.zip"
+        },
+        {
+          "name": "rom_y2-linux-arm64.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "linux-arm64",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 488895469,
+          "sha256": "db1e06b78f7a0c92f94a87ee7d2b26604a8088615af70d459ff5dba6b49ce4d2",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/rom_y2-linux-arm64.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261129-beta.2/rom_y2-linux-arm64.zip"
+        },
+        {
+          "name": "rom_y2-linux-legacy.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "linux-legacy",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 426054170,
+          "sha256": "b9873ad15a3275eb84a21df4dceceec030bbc38c96ac358b17451861de33bf52",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/rom_y2-linux-legacy.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261129-beta.2/rom_y2-linux-legacy.zip"
+        },
+        {
+          "name": "rom_y2-macos.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "macos",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 463860382,
+          "sha256": "9057aef697998532926a8e415b8bc4a68c4485938386a5dffcc5ba847f5d773e",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/rom_y2-macos.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261129-beta.2/rom_y2-macos.zip"
+        }
+      ],
+      "original_assets": [
+        "Classy-20261129-beta.2-y1.apk",
+        "Classy-20261129-beta.2.apk",
+        "rom_y1_type_a.zip",
+        "rom_y1_type_b.zip",
+        "rom_y2.zip",
+        "SHA256SUMS.txt",
+        "update-y1.json",
+        "update.json"
+      ],
+      "stats_url": "https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/stats.txt"
+    },
     {
       "tag": "20261129-beta",
       "title": "Portable Flashing Package: Classy 20261129 (beta)",
