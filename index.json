@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T07:17:59Z",
+  "generated_at": "2026-12-03T05:33:23Z",
   "source_repo": "ClassyPlayer/Classy",
   "source_fallback_repo": "",
   "mirror_repo": "y1-community/classy-mirror",
@@ -67,6 +67,227 @@
     }
   ],
   "releases": [
+    {
+      "tag": "20261202-beta",
+      "title": "Portable Flashing Package: Classy 20261202 (beta)",
+      "source_title": "Classy 20261202 (beta)",
+      "source_url": "https://github.com/ClassyPlayer/Classy/releases/tag/20261202-beta",
+      "source_fallback_url": "",
+      "published_at": "2026-12-02T09:26:40Z",
+      "prerelease": true,
+      "source_notes": "This is a beta release. To get it on the player, choose Settings > About > Update Channel > Beta.\n\n![Faster Music lists](https://github.com/user-attachments/assets/ba4cdde2-e984-4347-b324-cfea21d933cb)\n\n- Music lists open faster. The app now makes one index of the library in the background after each load and scan. Artists, Album Artists, Genres, Moods, and the albums and songs of an artist or genre read their rows from it, and no longer go through all songs at each opening. On a Y2 with 5,000 songs, Artists, Album Artists and an artist's All Songs now open with no pause of 100 ms or more.\n- Albums, Songs and Recently Added also open faster. Songs no longer makes a copy of each song, and Recently Added uses the file date that the scan stored, so it does not read each file on the card again.\n- Each EQ preset has its own curve, the same in the 5-band and the 10-band EQ. Before, Bass Booster played Dance, Pop, R&B, Rock and Vocal Booster played nothing, and with 10 bands all presets were flat.\n- EQ Bands (5, or 10 with more battery use) changes the EQ at once, and the music keeps playing. Before, the switch paused the music, and in a gapless queue it stopped the sound.\n- Settings > Playback > EQ is one list, as on the iPod: a tick marks the EQ that plays, then come the custom EQs (new, edit, delete). Bass Boost, Virtualizer and Crossfeed moved to Settings > Playback > Sound Effects. The EQ editor shows its band labels in the theme's text colour.\n- A track change makes about 30 % less memory garbage. The Now Playing and cover pane art now decode outside the Java heap, and the play queue file is no longer written again after a restart.\n\n#### Release assets\n\n| File | Target device | Notes |\n| :--- | :--- | :--- |\n| `Classy-20261202-beta.apk` | Innioasis Y2 (Android 4.4) | Standalone launcher APK (sideload or install) |\n| `Classy-20261202-beta-y1.apk` | Innioasis Y1 (Android 4.2) | Standalone launcher APK (sideload or install) |\n| `update.json` | Innioasis Y2 | OTA update metadata for the in-app updater |\n| `update-y1.json` | Innioasis Y1 | OTA update metadata for the in-app updater |\n| `rom_y2.zip` | Innioasis Y2 (MT6582) | Complete flashable ROM with dual-storage, watchdog & clickwheel keylayout |\n| `rom_y1_type_a.zip` | Innioasis Y1 (Type A) | Flashable ROM for Y1 players with original firmware 2.0.0 or higher |\n| `rom_y1_type_b.zip` | Innioasis Y1 (Type B) | Flashable ROM for Y1 players with original firmware below 2.0.0 |\n| `SHA256SUMS.txt` | All files | SHA-256 integrity checksums |\n\nFull changelog: https://github.com/ClassyPlayer/Classy/compare/20261201-beta...20261202-beta\n",
+      "assets": [
+        {
+          "name": "rom_y1_type_a-windows.zip",
+          "source_asset": "rom_y1_type_a.zip",
+          "platform": "windows",
+          "model": "Y1",
+          "type": "Type A",
+          "size": 633559756,
+          "sha256": "8e02824add302e58657a4e3ceb10d09a63ab7f282fe88936d58546be692d2954",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/rom_y1_type_a-windows.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261202-beta/rom_y1_type_a-windows.zip"
+        },
+        {
+          "name": "rom_y1_type_a-windows-legacy.zip",
+          "source_asset": "rom_y1_type_a.zip",
+          "platform": "windows-legacy",
+          "model": "Y1",
+          "type": "Type A",
+          "size": 518652778,
+          "sha256": "9d75eebbed8dd011077a8bae593dd169777b05bc64c66dbf3191e443268a1abf",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/rom_y1_type_a-windows-legacy.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261202-beta/rom_y1_type_a-windows-legacy.zip"
+        },
+        {
+          "name": "rom_y1_type_a-linux.zip",
+          "source_asset": "rom_y1_type_a.zip",
+          "platform": "linux",
+          "model": "Y1",
+          "type": "Type A",
+          "size": 745496994,
+          "sha256": "1ed53520cf2a79bb1ae6b3a96e13618860c67de6ee519fb887db1e3b94e79463",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/rom_y1_type_a-linux.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261202-beta/rom_y1_type_a-linux.zip"
+        },
+        {
+          "name": "rom_y1_type_a-linux-arm64.zip",
+          "source_asset": "rom_y1_type_a.zip",
+          "platform": "linux-arm64",
+          "model": "Y1",
+          "type": "Type A",
+          "size": 570400064,
+          "sha256": "47d9f7bb27bed51f38dd65f70354a5512a0b3417924892baa2aab44c6b099fb1",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/rom_y1_type_a-linux-arm64.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261202-beta/rom_y1_type_a-linux-arm64.zip"
+        },
+        {
+          "name": "rom_y1_type_a-linux-legacy.zip",
+          "source_asset": "rom_y1_type_a.zip",
+          "platform": "linux-legacy",
+          "model": "Y1",
+          "type": "Type A",
+          "size": 517067059,
+          "sha256": "e2bac904d93e0c3e85df3162066fd48457d372942a0ce84d9570d721d60d5669",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/rom_y1_type_a-linux-legacy.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261202-beta/rom_y1_type_a-linux-legacy.zip"
+        },
+        {
+          "name": "rom_y1_type_a-macos.zip",
+          "source_asset": "rom_y1_type_a.zip",
+          "platform": "macos",
+          "model": "Y1",
+          "type": "Type A",
+          "size": 553069626,
+          "sha256": "d0e13d34d9c7315826282ae1a04bdc39470e45f53479be45afbff877e4c143b7",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/rom_y1_type_a-macos.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261202-beta/rom_y1_type_a-macos.zip"
+        },
+        {
+          "name": "rom_y1_type_b-windows.zip",
+          "source_asset": "rom_y1_type_b.zip",
+          "platform": "windows",
+          "model": "Y1",
+          "type": "Type B",
+          "size": 630425219,
+          "sha256": "11f9709e23bbdd7d7a001a3f85309578540f1369b486fad04b686cb9feebd251",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/rom_y1_type_b-windows.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261202-beta/rom_y1_type_b-windows.zip"
+        },
+        {
+          "name": "rom_y1_type_b-windows-legacy.zip",
+          "source_asset": "rom_y1_type_b.zip",
+          "platform": "windows-legacy",
+          "model": "Y1",
+          "type": "Type B",
+          "size": 515518241,
+          "sha256": "70d7f5c8dae6d3ca7bb82a4445233874ae84db164ea88783f9c43d8cc8eef9aa",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/rom_y1_type_b-windows-legacy.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261202-beta/rom_y1_type_b-windows-legacy.zip"
+        },
+        {
+          "name": "rom_y1_type_b-linux.zip",
+          "source_asset": "rom_y1_type_b.zip",
+          "platform": "linux",
+          "model": "Y1",
+          "type": "Type B",
+          "size": 742362457,
+          "sha256": "e08e24cc3e2ef93003f9fa6a86c04fad7cab48b9020bc55b2c25fb440cd935d0",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/rom_y1_type_b-linux.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261202-beta/rom_y1_type_b-linux.zip"
+        },
+        {
+          "name": "rom_y1_type_b-linux-arm64.zip",
+          "source_asset": "rom_y1_type_b.zip",
+          "platform": "linux-arm64",
+          "model": "Y1",
+          "type": "Type B",
+          "size": 567265527,
+          "sha256": "58c7a42486bf20451843ef10ff520209840edc92f16efb2a9eaa5664ccea2da6",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/rom_y1_type_b-linux-arm64.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261202-beta/rom_y1_type_b-linux-arm64.zip"
+        },
+        {
+          "name": "rom_y1_type_b-linux-legacy.zip",
+          "source_asset": "rom_y1_type_b.zip",
+          "platform": "linux-legacy",
+          "model": "Y1",
+          "type": "Type B",
+          "size": 513932524,
+          "sha256": "73a44f3be4a36db3e3bfe411efba3fead0bbfadc636f2d5d064e5130071414f7",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/rom_y1_type_b-linux-legacy.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261202-beta/rom_y1_type_b-linux-legacy.zip"
+        },
+        {
+          "name": "rom_y1_type_b-macos.zip",
+          "source_asset": "rom_y1_type_b.zip",
+          "platform": "macos",
+          "model": "Y1",
+          "type": "Type B",
+          "size": 549935090,
+          "sha256": "fd694cb7eab4d422aacc3101f3d116d2a7a4e4fffb2c8ca973b12147388386bb",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/rom_y1_type_b-macos.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261202-beta/rom_y1_type_b-macos.zip"
+        },
+        {
+          "name": "rom_y2-windows.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "windows",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 598981817,
+          "sha256": "15667e15b91f75964710fa038ceea837949581c93353877b7c58dd7b72a7259f",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/rom_y2-windows.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261202-beta/rom_y2-windows.zip"
+        },
+        {
+          "name": "rom_y2-windows-legacy.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "windows-legacy",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 484074817,
+          "sha256": "007de3c6e9427a9240a875656ce835d4934e1639c370f0e042b39261825e5846",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/rom_y2-windows-legacy.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261202-beta/rom_y2-windows-legacy.zip"
+        },
+        {
+          "name": "rom_y2-linux.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "linux",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 720427335,
+          "sha256": "8f1180f897c00a661ba6d96a54800714920d860e6bdd3c93c25309f51993d3c1",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/rom_y2-linux.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261202-beta/rom_y2-linux.zip"
+        },
+        {
+          "name": "rom_y2-linux-arm64.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "linux-arm64",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 545330405,
+          "sha256": "a76190f8269a8a2b4e4c81a39dcfa44495ab3176a205042b9af0c917b729f22a",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/rom_y2-linux-arm64.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261202-beta/rom_y2-linux-arm64.zip"
+        },
+        {
+          "name": "rom_y2-linux-legacy.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "linux-legacy",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 482489098,
+          "sha256": "e039e3a38dbad470c5a9d5e23a5b2f52df1cf2b31a21e8e1d0d50ed3391acc51",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/rom_y2-linux-legacy.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261202-beta/rom_y2-linux-legacy.zip"
+        },
+        {
+          "name": "rom_y2-macos.zip",
+          "source_asset": "rom_y2.zip",
+          "platform": "macos",
+          "model": "Y2",
+          "type": "Stock",
+          "size": 520295321,
+          "sha256": "279fbca564b879c6bef06dbf3adde5baadd0a1160213ce1e104b476cf67f1f74",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/rom_y2-macos.zip",
+          "fallback_url": "https://github.com/ryan-specter/classy-mirror/releases/download/20261202-beta/rom_y2-macos.zip"
+        }
+      ],
+      "original_assets": [
+        "Classy-20261202-beta-y1.apk",
+        "Classy-20261202-beta.apk",
+        "rom_y1_type_a.zip",
+        "rom_y1_type_b.zip",
+        "rom_y2.zip",
+        "SHA256SUMS.txt",
+        "update-y1.json",
+        "update.json"
+      ],
+      "stats_url": "https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/stats.txt"
+    },
     {
       "tag": "20261201-beta",
       "title": "Portable Flashing Package: Classy 20261201 (beta)",
