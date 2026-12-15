@@ -41,6 +41,7 @@ import com.themoon.y1.managers.WirelessAdbManager
 import com.themoon.y1.managers.RadioSwitch
 import com.themoon.y1.managers.UpdateChannel
 import com.themoon.y1.managers.UsbDrive
+import com.themoon.y1.managers.ShuffleMode
 import com.themoon.y1.lists.Focus
 import com.themoon.y1.lists.ListSpec
 import com.themoon.y1.lists.Pane
@@ -83,7 +84,7 @@ class SettingsController(
     private val resetBacklightTimer: () -> Unit,
     private val applySoundSetting: () -> Unit,
     private val applyAlbumTiltSetting: () -> Unit,
-    private val setShuffle: (Boolean) -> Unit,
+    private val setShuffle: (Int) -> Unit,
     private val setRepeatMode: (Int) -> Unit,
     private val localize: (String) -> String,
     /** Puts the art into the cover pane of the top level (each time it shows). */
@@ -174,7 +175,7 @@ class SettingsController(
      */
     private val groups: List<SettingsGroup> by lazy { with(rows) { listOf(
         SettingsGroup("Playback", listOf(
-            toggle("Shuffle", { Prefs.SHUFFLE.get(prefs) }, setShuffle),
+            cycle("Shuffle", { ShuffleMode.get(prefs) }, setShuffle, ShuffleMode.LABELS),
             cycle("Repeat", { Prefs.REPEAT_MODE.get(prefs).let { if (it in 0..2) it else 0 } }, setRepeatMode, arrayOf("Off", "One", "All")),
             // Previous after a few seconds of a song goes back to its start (PreviousButton)
             toggle("Previous Restarts Song", Prefs.PREVIOUS_RESTARTS),
@@ -274,9 +275,13 @@ class SettingsController(
             toggle("Screen-Off Control", Prefs.SCREEN_OFF_CONTROL),
             toggle("Double-Click to Favorite", Prefs.DOUBLE_CLICK_FAVORITE),
             toggle("Hold Back for Now Playing", Prefs.BACK_HOLD_NOW_PLAYING),
-            // On: the model loads now (about 8 s); Off: its memory is free again
-            toggle("Hold Play/Pause for Voice Search", Prefs.VOICE_SEARCH) { on ->
-                MainActivity.instance?.let { com.themoon.y1.voice.VoiceSearch.onSettingChanged(it, on) }
+        )),
+        // Hold Play/Pause, and the speech model that it needs (VoiceSettings)
+        SettingsGroup("Voice", listOf(
+            // On: the model loads now (about 8 s), or the question to download it; Off: its memory is free again
+            toggle("Voice Search", { Prefs.VOICE_SEARCH.get(prefs) }, { on -> mainActivity?.let { VoiceSettings.setVoiceSearch(it, on) } }),
+            action("Speech Model", { VoiceSettings.modelValue(activity, localize) }, opens = true) {
+                mainActivity?.let { VoiceSettings.openModel(it) }
             },
         )),
         SettingsGroup("Connectivity", listOf(
@@ -869,6 +874,7 @@ class SettingsController(
                 "- LibVLC (LGPL 2.1)\n" +
                 "- fliwheel (GPL 3.0)\n" +
                 "- sherpa-onnx (Apache License 2.0) and ONNX Runtime (MIT)\n" +
+                "- Moonshine speech model, English (MIT; a separate download)\n" +
                 "- OkHttp (Apache License 2.0)\n" +
                 "- Conscrypt (Apache License 2.0)\n" +
                 "- ZXing (Apache License 2.0)\n" +
